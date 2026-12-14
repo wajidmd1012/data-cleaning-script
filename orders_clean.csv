@@ -1,0 +1,5 @@
+order_id,order_date,city,price,quantity,status,total
+1,2026-12-01,Kolkata,1200,2,Delivered,2400
+2,2026-01-13,Kolkata,1200,1,Delivered,1200
+4,2026-01-14,Mumbai,850,1,Delivered,850
+6,2026-01-15,Delhi,500,3,Pending,1500
